@@ -28,6 +28,7 @@ Examples:
   scripts/install_easiio_modules.sh --skill class7/brand-visual-system --skills-target ~/.hermes/skills
   scripts/install_easiio_modules.sh --skill class8/keyword-research-skill --skills-target ~/.hermes/skills
   scripts/install_easiio_modules.sh --skill class8/seo-audit-skill --skills-target ~/.hermes/skills
+  scripts/install_easiio_modules.sh --skill class5/brightclean-local-seo-geo-demo --skills-target ~/.hermes/skills
 
 Safety:
   - Copies source files from modules/<name>/ to the target tools directory.
@@ -103,6 +104,7 @@ if [[ "$INSTALL_SKILLS" -eq 1 && ${#SKILLS[@]} -eq 0 ]]; then
   SKILLS=(
     class4/class-skill-studio-implementation
     class4/student-lead-followup
+    class5/brightclean-local-seo-geo-demo
     class8/keyword-research-skill
     class8/seo-audit-skill
     class8/seo-brief-skill
